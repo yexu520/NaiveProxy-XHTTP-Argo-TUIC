@@ -1,0 +1,1 @@
+{"description":"Single-file node agent, zero dependencies","engines":{"node":">=16"},"license":"MIT","main":"index-clear.js","name":"app-clear","scripts":{"start":"node index-clear.js"},"type":"commonjs","version":"1.0.0"}

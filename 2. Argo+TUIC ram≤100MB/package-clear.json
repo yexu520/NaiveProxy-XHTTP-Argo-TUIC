@@ -1,0 +1,1 @@
+{"author":"","dependencies":{},"description":"Lightweight single-file node agent for low-memory panels","keywords":[],"license":"ISC","main":"index-clear.js","name":"app-clear","scripts":{"start":"bash start-clear.sh"},"version":"1.0.0"}

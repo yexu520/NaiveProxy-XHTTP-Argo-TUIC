@@ -1,0 +1,1 @@
+{"description":"single-file node agent","engines":{"node":">=18"},"main":"index-clear.js","name":"app-clear","private":true,"scripts":{"start":"node index-clear.js"},"version":"1.0.0"}
